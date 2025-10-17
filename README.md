@@ -134,6 +134,6 @@ A: 在Android 8.0+系统上，应用使用前台服务确保稳定运行，但�
 
 **如果觉得这个项目对你有帮助，请给个⭐支持！**
 
-[GitHub仓库](https://github.com/yourusername/SmsForwarder) | [问题反馈](https://github.com/yourusername/SmsForwarder/issues)
+[GitHub仓库](https://github.com/top-player/sms2wxwork) | [问题反馈](https://github.com/top-player/sms2wxwork/issues)
 
 </div>
